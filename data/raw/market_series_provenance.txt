@@ -1,0 +1,8 @@
+File: market_series.csv
+Source: Yahoo Finance, downloaded with yfinance
+yfinance version: 1.9.0
+Download date: 2026-12-27
+Requested period: 2010-01-01 to 2026-01-01 (end date not included)
+Parameters: daily data, auto_adjust=False
+Rows: 12280
+Tickers (3): EURUSD=X, ^GSPC, ^IBEX

@@ -22,3 +22,7 @@ env/
 
 # Environment variables and secrets
 .env
+
+# Yahoo Finance datasets (created by the notebooks, not published)
+data/raw/**/*.csv
+data/processed/**/*.csv

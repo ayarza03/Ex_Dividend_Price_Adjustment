@@ -1,0 +1,8 @@
+File: usa_stocks.csv
+Source: Yahoo Finance, downloaded with yfinance
+yfinance version: 1.9.0
+Download date: 2026-12-27
+Requested period: 2010-01-01 to 2026-01-01 (end date not included)
+Parameters: daily data, auto_adjust=False
+Rows: 363225
+Tickers (91): AAPL, ABBV, ABT, ACN, AIG, AMGN, AMT, AVGO, AXP, BA, BAC, BKNG, BLK, BMY, BNY, C, CAT, CL, CMCSA, COF, COP, COST, CRM, CSCO, CVS, CVX, DE, DHR, DIS, DUK, EMR, FDX, GD, GE, GILD, GM, GOOG, GOOGL, GS, HD, HON, IBM, INTC, INTU, JNJ, JPM, KO, LIN, LLY, LMT, LOW, MA, MCD, MDLZ, MDT, MET, META, MMM, MO, MRK, MS, MSFT, NEE, NKE, NVDA, ORCL, PEP, PFE, PG, PM, PYPL, QCOM, RTX, SBUX, SCHW, SO, SPG, T, TGT, TMO, TMUS, TXN, UNH, UNP, UPS, USB, V, VZ, WFC, WMT, XOM
